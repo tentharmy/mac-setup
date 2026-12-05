@@ -2,6 +2,7 @@ brew "gh"
 brew "helix"
 brew "spaceship"
 brew "zoxide"
+brew "tree"
 
 cask "1password"
 cask "chatgpt"

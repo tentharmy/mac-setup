@@ -54,6 +54,9 @@ else
     exit 1
 fi
 
+# Configure spaceship
+link_file "dotfiles/spaceshiprc.zsh" ".spaceshiprc.zsh"
+
 # Configure zprofile
 link_file "dotfiles/zprofile" ".zprofile"
 
