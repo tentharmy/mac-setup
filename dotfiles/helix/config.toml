@@ -1,0 +1,31 @@
+theme = "everforest_dark"
+
+[editor.cursor-shape]
+normal = "block"
+insert = "bar"
+select = "underline"
+
+[editor]
+
+# Disable automatic completion popups while typing.
+# Manual completion remains available with Ctrl-X in Insert mode.
+auto-completion = false
+
+[editor.lsp]
+
+# Do not automatically show function signatures while typing arguments.
+# Manual signature help remains available via Space-S in Normal mode.
+auto-signature-help = false
+display-signature-help-docs = false
+
+[keys.normal]
+
+# Delete selected text without overwriting the yank register.
+# Default Helix behavior: d deletes AND copies the selection.
+# With this mapping, d only deletes; y explicitly copies.
+d = "delete_selection_noyank"
+
+[keys.insert]
+"C-g" = "signature_help"
+"A-b" = "move_prev_word_start"
+"A-f" = "move_next_word_start"

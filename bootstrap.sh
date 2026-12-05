@@ -57,6 +57,9 @@ fi
 # Configure spaceship
 link_file "dotfiles/spaceshiprc.zsh" ".spaceshiprc.zsh"
 
+# Config helix
+link_file "dotfiles/helix/config.toml" ".config/helix/config.toml"
+
 # Configure zprofile
 link_file "dotfiles/zprofile" ".zprofile"
 
