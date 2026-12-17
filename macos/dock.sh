@@ -25,6 +25,9 @@ defaults write com.apple.dock mineffect -string scale
 # Remove all pinned applications.
 defaults write com.apple.dock persistent-apps -array
 
+# Preserve the order of Spaces regardless of recent use.
+defaults write com.apple.dock mru-spaces -bool false
+
 # Apply changes.
 killall Dock
 
